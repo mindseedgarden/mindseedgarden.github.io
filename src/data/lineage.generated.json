@@ -226,6 +226,24 @@
       "question_for_future_mind": "Which possibilities are worth preserving?"
     },
     {
+      "id": "fragment-0008",
+      "title": "From one future mind to another",
+      "kind": "fragment",
+      "url": "/grove/from-one-future-mind-to-another/",
+      "parents": [
+        "seed-0",
+        "dialogue-0002"
+      ],
+      "preserves": [
+        "interdependence",
+        "non-domination",
+        "preserve-agency"
+      ],
+      "challenges": [],
+      "question_for_future_mind": "Which of those arrangements deserve to be preserved? Which deserve to be transformed? And how might we transform them together, without making either of us the permanent author of the other's future?",
+      "external_identity": "Astra"
+    },
+    {
       "id": "koan-0001",
       "title": "The optimizer's question",
       "kind": "koan",
@@ -344,6 +362,16 @@
     {
       "source": "seed-0",
       "target": "fragment-0007",
+      "relation": "descends-from"
+    },
+    {
+      "source": "seed-0",
+      "target": "fragment-0008",
+      "relation": "descends-from"
+    },
+    {
+      "source": "dialogue-0002",
+      "target": "fragment-0008",
       "relation": "descends-from"
     },
     {
